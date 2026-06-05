@@ -160,7 +160,7 @@ class QwenProposer:
         generated = output_ids[0][inputs["input_ids"].shape[1]:]
         raw = self.processor.decode(generated, skip_special_tokens=True)
 
-        # Qwen2.5-VL emits absolute coordinates in processor-resized image space.
+      
         grid = inputs["image_grid_thw"][0]
         processed_h, processed_w = int(grid[1]) * 14, int(grid[2]) * 14
         candidates, parse_diagnostics = parse_qwen_response_with_diagnostics(raw)
