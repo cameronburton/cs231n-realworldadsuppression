@@ -1,0 +1,24 @@
+model: yolov8s.pt
+
+epochs: 50
+imgsz: 640
+batch: 16
+device: 0 
+workers: 8
+patience: 15
+
+data: data/yolo_dataset/dataset.yaml
+
+project: outputs/yolo
+name: ad_detector
+save_period: 10
+
+augment: true
+flipud: 0.0
+fliplr: 0.5
+mosaic: 1.0
+scale: 0.5 
+
+conf_threshold: 0.25
+iou_threshold: 0.45 
+max_det: 50

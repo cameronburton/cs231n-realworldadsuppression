@@ -1,0 +1,17 @@
+proposer: yolo
+
+segmenter: none
+
+tracker: none
+
+suppression: blur
+
+detect_every_n_frames: 5 
+
+yolo_cfg: configs/yolo.yaml
+qwen_cfg: configs/qwen.yaml
+qwen_yolo_cfg: configs/qwen_yolo.yaml
+sam_cfg: configs/sam.yaml
+
+output_dir: outputs
+save_intermediate: false 

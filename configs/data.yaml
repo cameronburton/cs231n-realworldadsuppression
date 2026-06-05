@@ -1,0 +1,23 @@
+mapillary_root: data/mapvillary_dataset
+yolo_dataset_dir: data/yolo_dataset
+coco_dataset_dir: data/coco_dataset
+splits_dir: data/splits
+
+ad_label: "object--sign--advertisement"
+
+hard_negative_labels:
+  - "object--sign--information"
+  - "object--sign--store"
+  - "object--sign--ambiguous"
+  - "object--sign--other"
+  - "object--traffic-sign--front"
+  - "object--traffic-sign--direction-front"
+  - "object--traffic-sign--parking"
+
+splits:
+  train: 0.70
+  val: 0.15 
+  test: 0.15
+
+image_size: 640
+seed: 42

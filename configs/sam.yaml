@@ -1,0 +1,13 @@
+checkpoint: checkpoints/sam2_hiera_large.pt
+model_cfg: sam2_hiera_l.yaml
+device: cpu
+
+box_padding_px: 10
+
+multimask_output: false
+mask_threshold: 0.0
+
+video:
+  offload_video_to_cpu: false
+  offload_state_to_cpu: false
+  async_loading_frames: false

@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+barkenv/
+
+# OS/editor noise
+.DS_Store
+.vscode/
+.idea/
+
+# Local datasets and generated artifacts
+data/
+outputs/
+checkpoints/
+outputs/report_tables/
+outputs/results_summary/
+
+# Model weights and large binary artifacts
+*.pt
+*.pth
+*.onnx
+*.engine
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.pdf
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local report drafts / templates
+cs231n_ad_blocker_project_summary.md
+docs/REPORT_SYNTHESIS.md
+Results-Check in .pdf
+Technical Milestone Check in- Cam Burton.pdf
+
+# Modal / experiment scratch
+modal.toml
+*.log
